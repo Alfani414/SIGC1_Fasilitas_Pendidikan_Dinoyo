@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Peta Pendidikan Dinoyo</title>
+
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="container navbar">
+        <div class="logo">
+          <i class="fas fa-map-marked-alt"></i> SIG <span>DINOYO</span>
+        </div>
+        <nav>
+          <ul class="menu">
+            <li><a href="#home">Beranda</a></li>
+            <li><a href="#data">Data Sekolah</a></li>
+            <li><a href="#info">Tujuan</a></li>
+            <li><a href="#peta" class="btn-nav">Peta & Layout</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <section id="home" class="hero">
+      <div class="container hero-content">
+        <span class="tag">WEBGIS 2025</span>
+        <h1>Peta Sebaran Fasilitas Pendidikan<br />Kelurahan Dinoyo</h1>
+        <p>
+          Portal data spasial fasilitas pendidikan SD, SMP, dan SMA/SMK di
+          wilayah Kelurahan Dinoyo, Kecamatan Lowokwaru.
+        </p>
+        <div class="hero-btns">
+          <a href="peta.html" class="btn-primary"
+            >Buka WebGIS Interaktif <i class="fas fa-globe"></i
+          ></a>
+        </div>
+      </div>
+    </section>
+
+    <section id="data" class="features">
+      <div class="container">
+        <div class="section-title">
+          <h2>Cakupan Data</h2>
+          <p>Klasifikasi fasilitas pendidikan berdasarkan jenjang formal.</p>
+        </div>
+        <div class="grid-cards">
+          <div class="card">
+            <div class="icon-bg red-soft"><i class="fas fa-child"></i></div>
+            <h3>SD / MI</h3>
+            <p>Lokasi Sekolah Dasar Negeri & Swasta di pemukiman warga.</p>
+          </div>
+          <div class="card">
+            <div class="icon-bg blue-soft">
+              <i class="fas fa-user-graduate"></i>
+            </div>
+            <h3>SMP / MTs</h3>
+            <p>Titik lokasi Sekolah Menengah Pertama (Zonasi).</p>
+          </div>
+          <div class="card">
+            <div class="icon-bg green-soft"><i class="fas fa-school"></i></div>
+            <h3>SMA / SMK</h3>
+            <p>Data lokasi Sekolah Menengah Atas dan Kejuruan.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="info" class="info-section">
+      <div class="container info-grid">
+        <div class="info-box left-box">
+          <div class="info-header">
+            <span class="icon-title"><i class="fas fa-bullseye"></i></span>
+            <h3>Tujuan Pemetaan</h3>
+          </div>
+          <ul class="clean-list">
+            <li>
+              <i class="fas fa-check-circle"></i
+              ><span
+                ><strong>Inventarisasi Digital</strong><br />Digitasi lokasi
+                sekolah ke database spasial.</span
+              >
+            </li>
+            <li>
+              <i class="fas fa-check-circle"></i
+              ><span
+                ><strong>Visualisasi Ganda</strong><br />Menyajikan data dalam
+                bentuk WebGIS interaktif dan Peta Layout cetak.</span
+              >
+            </li>
+          </ul>
+        </div>
+        <div class="info-box right-box">
+          <div class="info-header">
+            <span class="icon-title"><i class="fas fa-lightbulb"></i></span>
+            <h3>Manfaat Sistem</h3>
+          </div>
+          <ul class="clean-list">
+            <li>
+              <i class="fas fa-star"></i
+              ><span
+                ><strong>Bagi Masyarakat</strong><br />Informasi zonasi dan
+                lokasi sekolah terdekat.</span
+              >
+            </li>
+            <li>
+              <i class="fas fa-star"></i
+              ><span
+                ><strong>Bagi Akademisi</strong><br />Referensi data spasial
+                pendidikan Lowokwaru.</span
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="peta" class="map-gallery-section">
+      <div class="container">
+        <div class="section-title">
+          <h2>Galeri Peta</h2>
+          <p>Pilih mode visualisasi data yang Anda butuhkan.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <div class="gallery-card interactive-mode">
+            <div class="card-header">
+              <h3><i class="fas fa-laptop-code"></i> WebGIS Interaktif</h3>
+              <p>Peta digital yang dapat di-klik dan dieksplorasi.</p>
+            </div>
+            <div class="preview-box">
+              <img
+                src="images/peta-preview.png"
+                alt="Preview WebGIS"
+                class="preview-img"
+              />
+              <div class="overlay">
+                <a href="peta.html" class="btn-primary"
+                  ><i class="fas fa-play"></i> Mulai Interaksi</a
+                >
+              </div>
+            </div>
+            <div class="card-footer">
+              <span
+                ><i class="fas fa-mouse-pointer"></i> Fitur: Zoom, Pan, Popup
+                Info</span
+              >
+            </div>
+          </div>
+
+          <div class="gallery-card static-mode">
+            <div class="card-header">
+              <h3><i class="fas fa-print"></i> Layout Peta (Cetak)</h3>
+              <p>Dokumen peta standar dengan legenda & grid.</p>
+            </div>
+            <div class="preview-box">
+              <img
+                src="images/layout.png"
+                alt="Layout Peta"
+                class="preview-img fit-contain"
+              />
+              <div class="overlay">
+                <a
+                  href="images/layout.png"
+                  target="_blank"
+                  class="btn-secondary"
+                  ><i class="fas fa-expand"></i> Lihat Full Size</a
+                >
+              </div>
+            </div>
+            <div class="card-footer">
+              <span
+                ><i class="fas fa-file-image"></i> Fitur: Legenda, Skala, Arah
+                Mata Angin</span
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container footer-content">
+        <div class="footer-col">
+          <h4>Profile Pengembang</h4>
+          <p class="student-name">Wahyu Agung Pramono Alfani</p>
+          <p class="student-nim"><span class="badge">NIM: 23201075</span></p>
+          <p class="campus">
+            Mahasiswa Institut Teknologi dan Bisnis Asia Malang
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Alamat Kampus</h4>
+          <div class="address-box">
+            <i class="fas fa-map-marker-alt"></i>
+            <p>
+              Jl. Soekarno Hatta, Jl. Rembuksari No.1 A,<br />Mojolangu, Kec.
+              Lowokwaru,<br />Kota Malang, Jawa Timur 65113
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 Sistem Informasi Geografis.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
